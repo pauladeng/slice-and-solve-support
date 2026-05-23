@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Slice & Solve — Support</title>
+  <meta name="description" content="Support for Slice & Solve, the friendly kids' math game where every pizza is a math puzzle." />
+  <style>
+    :root {
+      --cream: #F5F0E8;
+      --cream-dark: #E8E0D0;
+      --ink: #1A1A2E;
+      --ink-soft: #4a4a5e;
+      --yellow: #FFD166;
+      --forest: #1B4332;
+      --orange: #FF6B35;
+      --shadow: 0 4px 0 rgba(0, 0, 0, 0.25);
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0; padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      background: var(--cream);
+      color: var(--ink);
+      line-height: 1.55;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+    header {
+      display: flex; align-items: center; gap: 16px;
+      margin-bottom: 32px;
+    }
+    .logo {
+      width: 72px; height: 72px;
+      border-radius: 20px;
+      background: var(--orange);
+      border: 1.5px solid var(--ink);
+      box-shadow: var(--shadow);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 36px;
+    }
+    h1 {
+      font-size: 32px;
+      margin: 0 0 4px;
+      letter-spacing: -0.5px;
+    }
+    .tag {
+      color: var(--ink-soft);
+      font-size: 15px;
+      margin: 0;
+    }
+    h2 {
+      font-size: 22px;
+      margin: 40px 0 12px;
+      border-bottom: 1.5px solid var(--ink);
+      padding-bottom: 6px;
+    }
+    p { margin: 0 0 12px; }
+    a { color: var(--forest); text-decoration: underline; }
+    .card {
+      background: white;
+      border: 1.5px solid var(--ink);
+      border-radius: 18px;
+      padding: 24px 28px;
+      margin: 16px 0;
+      box-shadow: var(--shadow);
+    }
+    .contact {
+      background: var(--yellow);
+    }
+    .contact a {
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+    details {
+      background: white;
+      border: 1.5px solid var(--ink);
+      border-radius: 14px;
+      padding: 14px 18px;
+      margin: 10px 0;
+      box-shadow: 0 2px 0 rgba(0, 0, 0, 0.2);
+    }
+    details summary {
+      cursor: pointer;
+      font-weight: 600;
+      list-style: none;
+      padding-right: 24px;
+      position: relative;
+    }
+    details summary::-webkit-details-marker { display: none; }
+    details summary::after {
+      content: '+';
+      position: absolute;
+      right: 0; top: 0;
+      font-size: 22px;
+      color: var(--orange);
+    }
+    details[open] summary::after { content: '−'; }
+    details > *:not(summary) { margin-top: 12px; }
+    footer {
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(0,0,0,0.12);
+      color: var(--ink-soft);
+      font-size: 13px;
+    }
+    ul { padding-left: 22px; margin: 0 0 12px; }
+    li { margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+
+    <header>
+      <div class="logo">🍕</div>
+      <div>
+        <h1>Slice &amp; Solve</h1>
+        <p class="tag">A friendly kids' math game · ages 5–12</p>
+      </div>
+    </header>
+
+    <p>
+      Slice &amp; Solve is a math game for kids where every pizza is a puzzle.
+      Players slice pizzas to learn fractions, make change at the counter, and count rows
+      of baking pizzas to learn multiplication. Designed for ages 5–12 with three
+      adjustable difficulty bands.
+    </p>
+
+    <h2>Get help</h2>
+    <div class="card contact">
+      <p style="margin:0 0 6px;"><strong>Have a question, found a bug, or have a feature suggestion?</strong></p>
+      <p style="margin:0;">Email us:
+        <a href="mailto:pauladeng1989@gmail.com?subject=Slice%20%26%20Solve%20Support">pauladeng1989@gmail.com</a>
+      </p>
+      <p style="margin:8px 0 0; font-size:14px;">We aim to respond within 2 business days.</p>
+    </div>
+
+    <h2>Frequently asked questions</h2>
+
+    <details>
+      <summary>Does Slice &amp; Solve collect any personal data?</summary>
+      <p>
+        No. All of your child's progress — name, avatar, level, coins, stars, and game history —
+        is stored only on the device. We do not collect, transmit, or share any personal information
+        with us or any third party. See our <a href="privacy.html">Privacy Policy</a> for details.
+      </p>
+    </details>
+
+    <details>
+      <summary>How do I change my child's name or avatar?</summary>
+      <p>
+        From the home screen, tap the menu icon in the top-left. The Edit Profile screen lets you
+        change the name, character color, hair style, face, and age band. Your child's level, coins,
+        and stars are preserved — only the appearance updates.
+      </p>
+    </details>
+
+    <details>
+      <summary>Can multiple children share the same device?</summary>
+      <p>
+        Yes. Open Edit Profile → tap the orange "Switch player" button. From the Players screen
+        you can add additional profiles or switch between them. Each child has their own progress,
+        avatar, and level.
+      </p>
+    </details>
+
+    <details>
+      <summary>How do I change the difficulty?</summary>
+      <p>
+        Open Edit Profile and choose a different age band (5–7, 7–9, or 9–12) under the "Age" section.
+        The puzzle difficulty adjusts immediately, but your child's level and rewards are kept.
+      </p>
+    </details>
+
+    <details>
+      <summary>What math topics does the game teach?</summary>
+      <ul>
+        <li><strong>Fractions</strong> — halves, thirds, quarters, fifths, sixths, eighths, twelfths.</li>
+        <li><strong>Money</strong> — making change with $1, $5, $10, and $20 bills.</li>
+        <li><strong>Multiplication</strong> — arrays of pizzas in the oven, up to 6 × 6 at the highest tier.</li>
+      </ul>
+      <p>New game modes unlock as players level up.</p>
+    </details>
+
+    <details>
+      <summary>The audio question-reading isn't working.</summary>
+      <p>
+        Slice &amp; Solve uses your device's built-in text-to-speech to read questions aloud.
+        Make sure your iPhone's volume is up and not on silent mode. You can tap the
+        speaker icon in any question bubble to replay the audio.
+      </p>
+    </details>
+
+    <details>
+      <summary>Are there ads or in-app purchases?</summary>
+      <p>
+        No. Slice &amp; Solve has no ads, no in-app purchases, and no external links. It's safe
+        for kids to use independently.
+      </p>
+    </details>
+
+    <details>
+      <summary>How do I delete a player profile?</summary>
+      <p>
+        From the Players screen, tap the trash icon next to the profile you want to remove.
+        You'll be asked to confirm. Note: at least one profile must always exist on the device.
+      </p>
+    </details>
+
+    <h2>Links</h2>
+    <p>
+      <a href="privacy.html">Privacy Policy</a><br/>
+    </p>
+
+    <footer>
+      <p>© 2026 Paula Deng. All rights reserved.</p>
+    </footer>
+
+  </div>
+</body>
+</html>
